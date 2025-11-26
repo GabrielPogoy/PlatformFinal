@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* -------------------- Header/Navbar Styles (Shared) -------------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon {
+    font-size: 20px;
+    margin-right: 5px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn {
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-logout {
+    color: #fff;
+    border: 1px solid #555;
+    background-color: transparent;
+}
+
+.profile-icon {
+    font-size: 30px;
+    color: #fff;
+    opacity: 0.8;
+}
+
+/* -------------------- Service Hero Section Styles -------------------- */
+.service-hero {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    background-image: 
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 1) 100%),
+        url('car-hands-tools.jpg');
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    
+    position: relative;
+    padding-top: 80px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 4vw;
+    font-weight: 900;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero-tagline {
+    font-size: 1.5vw;
+    font-weight: 400;
+    opacity: 0.9;
+    padding: 0 50px;
+}
+
+/* -------------------- Service Details Grid -------------------- */
+.service-details-section {
+    padding: 60px 50px;
+    background-color: #000;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px 10px 15px;
+    color: #fff;
+}
+
+.card-image {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 20px;
+    filter: brightness(0.9);
+}
+
+/* Individual Card Image Placeholders */
+.booking-image {
+    background-image: url('../images/image1.PNG'); 
+}
+.upcoming-image {
+    background-image: url('../images/2.PNG');
+}
+.history-image {
+    background-image: url('../images/3.PNG');
+}
+.recommended-image {
+    background-image: url('../images/4.PNG');
+}
+
+.card-btn {
+    background-color: #a07a3c;
+    color: #fff;
+    padding: 12px 0;
+    border-radius: 0;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.card-btn:hover {
+    background-color: #b38b4c;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+    .nav-links {
+        display: none;
+    }
+    .service-hero {
+        height: 40vh;
+    }
+    .hero-content h1 {
+        font-size: 8vw;
+    }
+    .hero-tagline {
+        font-size: 3vw;
+        padding: 0;
+    }
+    .service-details-section {
+        padding: 40px 20px;
+    }
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+    .card-image {
+        height: 200px;
+    }
+}

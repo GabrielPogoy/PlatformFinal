@@ -1,0 +1,271 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon {
+    font-size: 20px;
+    margin-right: 5px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn {
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-logout {
+    color: #fff;
+    border: 1px solid #555; 
+    background-color: transparent;
+}
+
+.btn-logout:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.profile-icon {
+    font-size: 30px; 
+    color: #fff;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.profile-icon:hover {
+    opacity: 1;
+}
+
+.about-container {
+    display: flex;
+    flex: 1;
+    width: 100%;
+    min-height: 100vh; 
+    padding-top: 80px;
+}
+
+.text-content {
+    flex: 1; 
+    background-color: #000;
+    padding: 80px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.text-content h2 {
+    font-size: 3.5vw; 
+    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.text-content .highlight {
+    color: #a07a3c; 
+}
+
+.text-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #ccc;
+    max-width: 600px; 
+}
+
+.text-content .question {
+    font-style: italic;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    color: #fff;
+    font-size: 18px;
+}
+
+.cta-and-social {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-btn {
+    background-color: #a07a3c; 
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #b38b4c;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    font-size: 24px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.social-icon.instagram { background-color: #E1306C; }
+.social-icon.google { background-color: #db4a39; }
+.social-icon.facebook { background-color: #3b5998; }
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+.bottom-quote {
+    font-style: italic;
+    font-size: 16px;
+    color: #aaa;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333; 
+    max-width: 600px;
+}
+
+.image-half {
+    flex: 1; 
+    background-image: 
+        linear-gradient(to left, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 0) 100%), 
+        url('mechanic-working.jpg');
+    background-size: cover;
+    background-position: center left;
+    background-repeat: no-repeat;
+    min-height: 100%;
+    position: relative;
+}
+
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+        padding-top: 0;
+    }
+    .text-content {
+        width: 100%;
+        padding: 60px 40px;
+        text-align: center;
+        align-items: center;
+    }
+    .text-content h2 {
+        font-size: 6vw;
+    }
+    .text-content p {
+        max-width: 100%;
+    }
+    .question {
+        max-width: 100%;
+    }
+    .cta-and-social {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .bottom-quote {
+        max-width: 100%;
+    }
+    .image-half {
+        width: 100%;
+        min-height: 350px;
+        background-position: center center;
+    }
+    .navbar {
+        padding: 15px 30px;
+    }
+    .nav-links {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+    .text-content {
+        padding: 40px 20px;
+    }
+    .text-content h2 {
+        font-size: 9vw;
+    }
+    .text-content p {
+        font-size: 15px;
+    }
+    .question {
+        font-size: 16px;
+    }
+    .contact-btn {
+        width: 80%;
+        padding: 10px 20px;
+    }
+    .image-half {
+        min-height: 250px;
+    }
+    .bottom-quote {
+        font-size: 14px;
+    }
+}

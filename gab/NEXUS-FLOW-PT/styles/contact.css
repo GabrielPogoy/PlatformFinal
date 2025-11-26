@@ -1,0 +1,270 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon {
+    font-size: 20px;
+    margin-right: 5px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn {
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-logout {
+    color: #fff;
+    border: 1px solid #555;
+    background-color: transparent;
+}
+
+.profile-icon {
+    font-size: 30px;
+    color: #fff;
+    opacity: 0.8;
+}
+
+.contact-hero {
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: 
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.8) 100%),
+        url('car-lift-workshop.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding-top: 80px;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.hero-text h1 {
+    font-size: 5vw;
+    font-weight: 900;
+    margin-bottom: 5px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.hero-text h2 {
+    font-size: 2.5vw;
+    font-weight: 400;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.hero-text p {
+    font-size: 16px;
+    font-style: italic;
+    color: #ccc;
+}
+
+.contact-details-section {
+    display: flex;
+    min-height: 60vh;
+}
+
+.info-panel {
+    flex: 1;
+    background-color: #8B0000;
+    padding: 50px;
+    color: #fff;
+    font-size: 16px;
+}
+
+.info-group {
+    margin-bottom: 30px;
+}
+
+.info-group h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.info-group ul {
+    list-style-type: '• ';
+    padding-left: 20px;
+}
+
+.info-group ul li {
+    margin-bottom: 5px;
+}
+
+.info-group .open-everyday {
+    font-weight: normal;
+    font-style: italic;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.info-panel p {
+    margin-bottom: 5px;
+    padding-left: 20px;
+}
+
+.form-panel {
+    flex: 1;
+    background-color: #000;
+    padding: 50px;
+    color: #fff;
+}
+
+.form-panel h3 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"] {
+    background-color: #806666;
+    border: none;
+    padding: 15px;
+    border-radius: 0;
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    background-color: #806666;
+    border: none;
+    padding: 15px;
+    border-radius: 0;
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 16px;
+    min-height: 150px;
+    resize: vertical;
+}
+
+.send-btn {
+    align-self: flex-start;
+    background-color: #a07a3c;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.send-btn:hover {
+    background-color: #b38b4c;
+}
+
+@media (max-width: 992px) {
+    .contact-details-section {
+        flex-direction: column;
+        min-height: auto;
+    }
+    .info-panel, .form-panel {
+        padding: 40px 30px;
+    }
+    .contact-hero {
+        height: 30vh;
+    }
+    .hero-text h1 {
+        font-size: 8vw;
+    }
+    .hero-text h2 {
+        font-size: 4vw;
+    }
+    .navbar {
+        padding: 15px 30px;
+    }
+    .nav-links {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+    .info-panel, .form-panel {
+        padding: 30px 20px;
+    }
+    .hero-text h1 {
+        font-size: 10vw;
+    }
+    .hero-text h2 {
+        font-size: 6vw;
+    }
+    .hero-text p {
+        font-size: 14px;
+    }
+}
